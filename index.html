@@ -1,0 +1,146 @@
+<DOCTYPE html>
+    <html lang="pt-BR">
+
+    <head>
+        <meta charset="UTF-8" />
+
+        <title>Minha primeira página</title>
+
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+
+    <body>
+        <h1>Título h1</h1>
+        <h2>Título h2</h2>
+        <h3>Título h3</h3>
+        <h4>Título h4</h4>
+        <h5>Título h5</h5>
+        <h6>Título h6</h6>
+
+        <p class="content">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa, saepe autem nemo assumenda similique,
+            molestiae illo ipsam quasi accusamus quod in sit facere sapiente laborum facilis animi praesentium inventore
+            doloribus.
+            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Dicta nulla eligendi animi facilis, doloremque est
+            nemo perferendis voluptatum ad officiis quisquam doloribus vitae, non nihil. Nulla unde dolorem eaque enim?
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Quam possimus a molestiae nisi, id ratione cum
+            adipisci? Earum vel praesentium officia impedit accusantium facere labore. Quam ducimus animi dolor
+            necessitatibus.
+        </p>
+
+        <a href="https://www.natcrom.com">Acesse a natcrom</a>
+        <br />
+        <a href="https://www.natcrom.com" target="_blank">Acesse a natcrom em outra guia</a>
+        <br />
+        <a href="#id_seção">Acesse uma seção da página</a>
+        <br />
+
+        <img src="https://images.unsplash.com/photo-1506953823976-52e1fdc0149a?q=80&w=435&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+            alt="Paraiso" height="400px" width="200px" />
+
+        <div class="lists">
+            <ul id="unordened-list">
+                <li>Item 1</li>
+                <li>Item 2</li>
+                <li>Item 3</li>
+                <li>Item 4</li>
+            </ul>
+
+            <ol>
+                <li>Item 1</li>
+                <li>Item 2</li>
+                <li>Item 3</li>
+                <li>Item 4</li>
+            </ol>
+        </div>
+
+        <table border="1">
+            <thead>
+                <tr>
+                    <th colspan="4"> LISTA DE CHAMADA</th>
+                </tr>
+
+                <tr>
+                    <th>Aluno</th>
+                    <th>Terça</th>
+                    <th>Quinta</th>
+                    <th>Sexta</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>Isabel</td>
+                    <td>X</td>
+                    <td>X</td>
+                    <td>X</td>
+                </tr>
+                <tr>
+                    <td>Luiz</td>
+                    <td>X</td>
+                    <td>X</td>
+                    <td>X</td>
+                </tr>
+                <tr>
+                    <td>Michele</td>
+                    <td>X</td>
+                    <td>X</td>
+                    <td>X</td>
+                </tr>
+            </tbody>
+
+            <tfoot>
+                <tr>
+                    <td colspan="4"> MENTES BRILHANTES 2025</td>
+                </tr>
+            </tfoot>
+        </table>
+
+        <form>
+            <fieldset>
+                <label for="name">Digite seu nome completo</label>
+                <input type="text" id="name" name="fullName" placeholder="Nome completo" maxlenght="100" />
+            </fieldset>
+
+            <fieldset>
+                <label for="age">Digite sua idade</label>
+                <input type="number" name="age" id="age" min="1" max="100" step="1" />
+            </fieldset>
+
+            <fieldset>
+                <label for="email">Digite seu e-mail</label>
+                <input type="email" name="email" id="email" placeholder="e-mail" />
+            </fieldset>
+
+            <fieldset>
+                <label for="gender">Digite seu genero</label>
+                <input type="radio" name="gender" id="male" value="male" />
+                <label for="male">Masculino</label>
+                <input type="radio" name="gender" id="female" value="female" />
+                <label for="female">Feminino</label>
+
+            </fieldset>
+
+            <fieldset>
+                <label for="interests">Selecione seus interesses</label>
+                <input type="checkbox" name="interests" id="games" value="games" />
+                <label for="games">Jogos</label>
+                <input type="checkbox" name="interests" id="sports" value="sports" />
+                <label for="sports">Esportes</label>
+
+            </fieldset>
+            <label for="country">Selecione sua cidade</label>
+            <select name="country" id="country">
+                <option value="araraquara">Araraquara</option>
+                <option value="sao carlos">São Carlos</option>
+                <option value="ibate">Ibaté</option>
+                <option value="américo-brasiliense">Américo Brasiliense</option>
+            </select>
+            </fieldset>
+
+            <button type="submit">Enviar</button>
+            <button type="reset">Limpar os campos</button>
+        </form>
+    </body>
+
+    </html>
